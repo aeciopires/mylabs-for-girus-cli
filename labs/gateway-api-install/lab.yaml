@@ -34,14 +34,14 @@ data:
           - "O Gateway API define vários CRDs, como GatewayClass, Gateway, HTTPRoute, TCPRoute, entre outros."
           - "A instalação dos CRDs é o primeiro passo para configurar um gateway no Kubernetes."
           - "Instale os CRDs padrão da Gateway API fornecidos pelo Nginx Gateway Fabric."
-          - "A versão 2.9.0 do NGINX Gateway Fabric, usada neste laboratório, é compatível com a versão 'v1.7.0' da Gateway API e com o Kubernetes 1.32 ou superior."
+          - "A versão 2.9.2 do NGINX Gateway Fabric, usada neste laboratório, é compatível com a versão 'v1.7.0' da Gateway API e com o Kubernetes 1.32 ou superior."
           - |
             ```
-            kubectl kustomize https://github.com/nginx/nginx-gateway-fabric/config/crd/gateway-api/standard?ref=v2.9.0 | kubectl apply -f -
+            kubectl kustomize https://github.com/nginx/nginx-gateway-fabric/config/crd/gateway-api/standard?ref=v2.9.2 | kubectl apply -f -
             ```
           - |
             ```
-            kubectl apply --server-side -f https://raw.githubusercontent.com/nginx/nginx-gateway-fabric/v2.9.0/deploy/crds.yaml
+            kubectl apply --server-side -f https://raw.githubusercontent.com/nginx/nginx-gateway-fabric/v2.9.2/deploy/crds.yaml
             ```
           - "Verifique se os CRDs foram instalados corretamente com o seguinte comando."
           - |
@@ -60,7 +60,7 @@ data:
           - "Instale-o no modo NodePort usando o seguinte comando."
           - |
             ```
-            kubectl apply -f https://raw.githubusercontent.com/nginx/nginx-gateway-fabric/v2.9.0/deploy/nodeport/deploy.yaml
+            kubectl apply -f https://raw.githubusercontent.com/nginx/nginx-gateway-fabric/v2.9.2/deploy/nodeport/deploy.yaml
             ```
           - "Verifique os objetos criados no namespace 'nginx-gateway'."
           - |
